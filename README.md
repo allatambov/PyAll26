@@ -27,7 +27,7 @@
 * [Неделя 7. Парсинг HTML](https://github.com/allatambov/PyAll26/blob/main/week07.md)
 * [Лабораторная №4. Массивы NumPy](https://github.com/allatambov/PyAll26/blob/main/l04.md)
 * [Недели 8-9. Датафреймы pandas: работа с таблицами](https://github.com/allatambov/PyAll26/blob/main/week08-09.md)
-* [Недели 10. Датафреймы pandas и геоданные](https://github.com/allatambov/PyAll26/blob/main/week10.md)
+* [Неделя 10. Датафреймы pandas и геоданные](https://github.com/allatambov/PyAll26/blob/main/week10.md)
 
 ## Домашние задания
 
