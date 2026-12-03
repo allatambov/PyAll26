@@ -29,6 +29,10 @@
 * [Недели 8-9. Датафреймы pandas: работа с таблицами](https://github.com/allatambov/PyAll26/blob/main/week08-09.md)
 * [Неделя 10. Датафреймы pandas и геоданные](https://github.com/allatambov/PyAll26/blob/main/week10.md)
 
+## Learning outcomes
+
+* [Что выносится на экзамен](https://github.com/allatambov/PyAll26/blob/main/outcomes.md)
+
 ## Домашние задания
 
 ### Домашнее задание 1 (дедлайн 05.11.2026 23:59)
