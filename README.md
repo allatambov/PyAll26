@@ -50,4 +50,7 @@
 ## Для тренировки
 
 * Модуль 1: [train01.ipynb](https://github.com/allatambov/PyAll26/blob/main/train01.ipynb)
-* Модуль 2: train02.ipynb
+
+## Экзамен
+
+Папка с вариантами:  [https://disk.yandex.ru/d/UhXZf6d6oDHvcQ], загружать [сюда](https://www.dropbox.com/request/vdkdjtyxsyydvpmwlgin).
