@@ -53,4 +53,4 @@
 
 ## Экзамен
 
-Папка с вариантами:  [https://disk.yandex.ru/d/UhXZf6d6oDHvcQ], загружать [сюда](https://www.dropbox.com/request/vdkdjtyxsyydvpmwlgin).
+[Папка](https://disk.yandex.ru/d/UhXZf6d6oDHvcQ) с вариантами, загружать [сюда](https://www.dropbox.com/request/vdkdjtyxsyydvpmwlgin).
